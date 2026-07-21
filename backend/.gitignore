@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+
+# dotenv environment variables
+.env
+.env.*
+!.env.example
+
+# build / output
+dist/
+build/
+coverage/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# misc
+.DS_Store
+
+# runtime data
+pids/
+*.pid
+*.seed
+
+# cache
+.cache/
+
+# temp
+*.tmp
+
+# optional: multer uploads or generated files (keep if you do upload outputs)
+uploads/
+
